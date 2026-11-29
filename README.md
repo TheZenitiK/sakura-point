@@ -1,14 +1,19 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/e82a6f1c-bc09-4f8d-839c-0917cf8bf104" width="136" height="136" alt="SakuraPoint Logo">
+<img src="https://github.com/user-attachments/assets/6b9231d4-8ac7-4b70-8077-a6f30294dd80" width="136" height="136" alt="SakuraPoint Logo">
 
 # SakuraPoint
 
-**Лёгкий и быстрый аниме-клиент на базе Shikimori для Android**
+**Лёгкий и быстрый клиент на базе Shikimori для Android**
 
 <p>
+  <img src="https://img.shields.io/badge/Status-Alpha%20%2F%20In%20Dev-F59E0B?style=for-the-badge" alt="Alpha / In Dev">
   <img src="https://img.shields.io/badge/Android-10%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 10+">
   <img src="https://img.shields.io/badge/Arch-ARM64-18181B?style=for-the-badge" alt="ARM64">
+  <img src="https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
+</p>
+
+<p>
   <img src="https://img.shields.io/badge/Database-Shikimori-F472B6?style=for-the-badge" alt="Shikimori">
   <img src="https://img.shields.io/badge/UI-Material%20You-6366F1?style=for-the-badge" alt="Material You">
 </p>
@@ -28,13 +33,15 @@
 
 <a name="ru"></a>
 
-> **SakuraPoint** — быстрое и минималистичное приложение для просмотра и отслеживания аниме на базе **Shikimori**. Сочетает высокую скорость работы, небольшой вес и удобный интерфейс в стиле **Material You**.
+> **SakuraPoint** — быстрое и минималистичное приложение на базе **Shikimori**. Сочетает высокую скорость за счёт **Kotlin**, небольшой вес, продуманный внешний вид в стиле **Material You** и расширенный функционал.
+>
+> **Статус разработки:** проект находится в активной разработке на стадии **альфа-версии** — часть функций может дорабатываться и меняться.
 
 ### Что умеет приложение
-- **Интеграция с Shikimori** — каталог тайтлов, списки просмотра, оценки и **система друзей** всегда под рукой.
+- **Полноценная база Shikimori** — просмотр информации об **аниме**, **манге** и **ранобэ**, списки просмотра, карточки **персонажей** и **авторов**, работа с **клубами** и **добавление друзей**.
 - **Собственный плеер** — поддержка популярных балансеров и дистрибьюторов (*Kodik* и других), выбор озвучки и качества, а также **пропуск опенингов и эндингов**.
-- **Гибкий поиск и фильтры** — быстрый подбор тайтлов по жанрам, годам, статусам и форматам.
-- **Кастомизация и скорость** — светлая и тёмная темы, настройка цветовых акцентов, минимальный вес и плавная работа без лишней тяжести.
+- **Удобные фильтры и поиск** — быстрый и точный подбор тайтлов и разделов по жанрам, годам, статусам и форматам.
+- **Скорость и дизайн** — высокая отзывчивость благодаря **Kotlin**, компактный размер, крутой внешний вид, **Material You**, светлая и тёмная темы, а также настройка цветовых акцентов.
 
 <details>
 <summary><strong>Скриншоты</strong></summary>
@@ -52,10 +59,10 @@
 
 | Раздел | Описание |
 | :--- | :--- |
-| **Плеер и дистрибьюторы** | Поддержка популярных источников воспроизведения, выбор озвучки, автопропуск OP / ED |
-| **Каталог и профиль** | Синхронизация с Shikimori, умные фильтры, лента друзей и списки |
-| **Интерфейс** | Material You, светлая и тёмная темы, динамические акценты |
-| **Требования** | **Android 10+** · только **ARM64** (64-bit) |
+| **База Shikimori и соцсети** | Аниме, манга, ранобэ, персонажи, авторы, клубы, добавление друзей |
+| **Плеер и фильтры** | Плеер (*Kodik* и др.), пропуск OP / ED, удобные фильтры поиска |
+| **Интерфейс и скорость** | Написан на **Kotlin**, быстрый запуск, Material You, темы и акценты |
+| **Требования** | **Android 10+** · только **ARM64** (64-bit) · **Alpha** |
 
 ---
 
@@ -65,13 +72,15 @@
 
 <br>
 
-> **SakuraPoint** is a fast and minimalist anime client powered by **Shikimori**. It blends snappy performance, a compact footprint, and a clean **Material You** interface.
+> **SakuraPoint** is a fast and minimalist client powered by **Shikimori**. It combines high performance thanks to **Kotlin**, a compact footprint, a sleek **Material You** look, and rich features.
+>
+> **Development Status:** the app is in active development as an **alpha version** — features and UI details may evolve.
 
 ### Key Highlights
-- **Shikimori Integration** — anime catalog, watchlists, ratings, and a **friends system** in one place.
+- **Full Shikimori Database** — browse information on **anime**, **manga**, and **light novels**, manage watchlists, view **characters** and **authors**, join/browse **clubs**, and **add friends**.
 - **Built-in Player** — support for popular streaming providers (*Kodik* and others), audio and quality selection, plus **opening and ending skip**.
-- **Smart Search & Filters** — filter titles by genres, release years, statuses, and formats effortlessly.
-- **Customization & Speed** — light and dark themes, accent customization, small size, and smooth, lightweight performance.
+- **Convenient Filters & Search** — fast, intuitive filtering by genres, release years, statuses, and formats.
+- **Speed & Design** — snappy performance powered by **Kotlin**, small app size, clean visual polish, **Material You**, light and dark themes, and customizable accent colors.
 
 <details>
 <summary><strong>Screenshots</strong></summary>
@@ -89,9 +98,9 @@
 
 | Area | Details |
 | :--- | :--- |
-| **Player & Providers** | Multi-provider streaming support, dubbing & quality options, OP / ED skip |
-| **Catalog & Social** | Shikimori sync, flexible search filters, friends activity & lists |
-| **Design** | Material You, light & dark modes, customizable color accents |
-| **Requirements** | **Android 10+** · **ARM64** only (64-bit) |
+| **Shikimori & Social** | Anime, manga, light novels, characters, authors, clubs, friend requests |
+| **Player & Filters** | Built-in player (*Kodik* & others), OP / ED skip, flexible search filters |
+| **Design & Speed** | Built with **Kotlin**, fast & lightweight, Material You, themes & accents |
+| **Requirements** | **Android 10+** · **ARM64** only (64-bit) · **Alpha** |
 
 </details>
